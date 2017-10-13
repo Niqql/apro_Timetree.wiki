@@ -1,1 +1,1 @@
-Welcome to the apro_Timetree wiki!
+Willkommen auf unserer TimeTree Wiki, yo!
